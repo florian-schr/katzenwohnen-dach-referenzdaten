@@ -1,0 +1,30 @@
+{
+  "profile": "tabular-data-package",
+  "name": "katzenwohnen-dach-referenzdaten",
+  "title": "Katzenwohnen.de — DACH Referenzdatensatz Wohnungskatzen (DE, AT, CH)",
+  "version": "1.0.0",
+  "homepage": "https://katzenwohnen.de/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "Katzenwohnen",
+    "Wohnungskatzen",
+    "Katzenhaltung",
+    "Mietrecht",
+    "Tierschutzverordnung",
+    "DACH"
+  ],
+  "resources": [
+    {
+      "name": "wohnungskatzen_dach_referenzdaten_2026",
+      "path": "wohnungskatzen_dach_referenzdaten_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    }
+  ]
+}

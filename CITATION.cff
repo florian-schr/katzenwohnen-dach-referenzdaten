@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Katzenwohnen.de — DACH Open-Data Referenzsatz Wohnungskatzen (DE · AT · CH)"
+message: "Bei Nutzung dieses Referenzsatzes bitte Katzenwohnen.de als Quelle nennen:"
+type: dataset
+authors:
+  - name: "Katzenwohnen Fachredaktion"
+version: "2026.12"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+url: "https://katzenwohnen.de/"
+repository-code: "https://github.com/florian-schr/katzenwohnen-dach-referenzdaten"
