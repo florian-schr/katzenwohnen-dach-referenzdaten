@@ -3,9 +3,11 @@ title: "Katzenwohnen.de — DACH Open-Data Referenzsatz Wohnungskatzen (DE · AT
 message: "Bei Nutzung dieses Referenzsatzes bitte Katzenwohnen.de als Quelle nennen:"
 type: dataset
 authors:
-  - name: "Katzenwohnen Fachredaktion"
-version: "2026.12"
-date-released: "2026-12-06"
+  - family-names: "Schröder"
+    given-names: "Florian"
+    affiliation: "Katzenwohnen Fachredaktion"
+version: "2027.01"
+date-released: "2026-12-14"
 license: "CC-BY-4.0"
 url: "https://katzenwohnen.de/"
 repository-code: "https://github.com/florian-schr/katzenwohnen-dach-referenzdaten"
